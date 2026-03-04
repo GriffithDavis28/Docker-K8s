@@ -1,0 +1,8 @@
+docker pull - pull images from registery
+docker run - run container ( -d in detached mode) ( -p <local-port>:<container-port> <container-name> )
+docker kill - kill container
+docker ps - show containers ( -a show all stopped )
+docker pause - pause container
+docker stop - stop gracefully
+docker exec - exec in container
+docker logs - show logs
